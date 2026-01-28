@@ -1,0 +1,100 @@
+/*showcase section*/
+.show {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  background-color: #D4AF37;
+  color: #000000;
+}
+
+.show-text h1 {
+  font-family: 'Georgia', serif;
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.show-text p {
+  font-family: 'Arial', sans-serif;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.shop-button {
+  text-decoration: none;
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #000000;
+  color: #D4AF37;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.shop-button:hover {
+  background-color: #FFFFFF;
+  color: #000000;
+  transition: 1s;
+}
+/*Responsiveness*/
+@media (max-width: 768px) {
+  .show {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 15px;
+  }
+
+  .show-text h1 {
+    font-size: 2rem; 
+  }
+
+  .show-text p {
+    font-size: 1rem;
+  }
+
+  .show-img img {
+    width: 90%; 
+    margin-top: 20px;
+  }
+}
+/* info cards section*/
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 50px;
+  background-color: #FFFFFF;
+}
+
+.card {
+  background-color: #F5F5F5;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.card h2 {
+  color: #D4AF37;
+  font-family: 'Georgia', serif;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #000000;
+  font-family: 'Arial', sans-serif;
+}
+ /* about section*/
+.about {
+  text-align: center;
+}
+
+.about h2 {
+  color: #000000;
+  font-family: 'Georgia', serif;
+  margin-bottom: 10px;
+}
+
+.about p {
+  font-family: 'Arial', sans-serif;
+  margin-bottom: 10px;
+
+}
